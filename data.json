@@ -4,7 +4,7 @@
   "html_head": "<meta name=\"google-site-verification\" content=\"r2hAp70PDdCziSrZ031h9d9T2o-UZIxBSwvqfYDn3PY\" />\n<link rel=\"canonical\" href=\"https://betcata-casino.co.uk/\">\n\n",
   "template": "tupchiy",
   "language_code": "en-GB",
-  "allow_indexing": false,
+  "allow_indexing": true,
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": true,
@@ -552,8 +552,8 @@
     }
   ],
   "url": "betcata-casino.co.uk",
-  "_generated_at": "2026-12-01T15:46:46.066Z",
+  "_generated_at": "2026-12-01T15:47:13.451Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-01T15:46:46.825Z",
-  "_deploy_trigger": "gwtucp"
+  "_last_deploy": "2026-12-01T15:47:15.201Z",
+  "_deploy_trigger": "q3nul"
 }
