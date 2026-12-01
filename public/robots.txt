@@ -2,4 +2,4 @@ User-agent: *
 Disallow: /trackback/
 Disallow: /play/*
 
-Sitemap: https://glamluck-casino.co.uk/sitemap.xml
+Sitemap: https://betcata-casino.co.uk/sitemap.xml
